@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daylin Modas · plus size</title>
+<meta name="claude:search" content="Prévia de catálogo online de uma loja de roupas do Brás, em São Paulo. A cliente escolhe as peças, monta o pedido e envia pelo WhatsApp da loja. Vitrine de moda com fotos da própria loja, feita como amostra pela Livre Escala.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1f1a1d;--mute:#6f666b;--line:#ece6e9;--tile:#f5f1f3;--acc:#a2346f;--fd:"Figtree",system-ui,sans-serif;--fb:"Figtree",system-ui,sans-serif;--r:999px;--pbg:#a2346f;--pink:#fff;--ph:800 40px/1.05 "Figtree",sans-serif;--pp:800 34px/1 "Figtree",sans-serif}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--fb);overflow-x:clip;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.pre{font:12px/1.4 var(--fb);text-align:center;padding:6px 12px;background:var(--ink);color:var(--bg);letter-spacing:.02em}
+.pc{position:relative}
+.pc-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--tile)}
+.pc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.pc-img img+img{opacity:0}
+@media (hover:hover){.pc-img:hover img+img{opacity:1}}
+.pc-sizes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.pc-sz{min-width:44px;min-height:40px;padding:0 10px;border:1px solid var(--line);background:transparent;font-size:13px}
+.pc-sz[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pc-add{margin-top:10px;width:100%;min-height:44px;border:1px solid var(--ink);background:transparent;font-size:14px}
+.pc-add:hover{background:var(--ink);color:var(--bg)}
+.pc-add:disabled{opacity:.35;cursor:not-allowed;background:transparent;color:var(--ink)}
+.cart{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);color:var(--bg)}
+.cart .in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;min-height:64px}
+.cart .sum{flex:1;font-size:13px;line-height:1.35}.cart .sum b{display:block;font-size:15px}
+.cart .go{min-height:46px;padding:0 22px;display:inline-flex;align-items:center;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;border-radius:var(--r,0)}
+.cart .go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.drawer{position:fixed;left:0;right:0;bottom:64px;z-index:19;background:var(--bg);border-top:1px solid var(--line);max-height:60vh;overflow:auto;box-shadow:0 -12px 40px rgba(0,0,0,.12)}
+.drawer .in{max-width:760px;margin:0 auto;padding:18px 20px}
+.line{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.line span{flex:1}
+.q{width:40px;height:40px;border:1px solid var(--line);background:transparent}
+.warn{font-size:13px;margin-top:10px;font-weight:600}
+.prop{padding:72px 20px;background:var(--pbg,var(--ink));color:var(--pink,var(--bg))}
+.prop .in{max-width:1100px;margin:0 auto}
+.prop h2{font:var(--ph,500 32px/1.1 var(--fd));margin:0 0 14px;max-width:22ch}
+.prop p{max-width:58ch;opacity:.85;margin:0 0 10px;font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:currentColor;margin:26px 0;border:1px solid currentColor}
+.plan{background:var(--pbg,var(--ink));padding:20px}
+.plan small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.plan b{display:block;font:var(--pp,500 30px/1.1 var(--fd));margin-top:6px}
+.plan.rec{background:var(--pink,var(--bg));color:var(--pbg,var(--ink))}
+.prop a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid currentColor;text-decoration:none;font-size:14px;margin-top:8px}
+@media(max-width:700px){.plans{grid-template-columns:1fr}}
+@media(max-width:520px){.cart .in{padding:8px 12px;gap:8px}.cart .sum{font-size:12px}.cart .sum span{display:none}.cart .sum b{font-size:14px}.cart .go{padding:0 14px;font-size:13px;min-height:44px}#bagToggle{display:none}}
+.foot{padding:28px 20px;font-size:13px;border-top:1px solid var(--line)}
+.foot .in{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.top .in{max-width:1400px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:0 20px;min-height:64px}
+.logo{font:400 34px/1 "Pinyon Script",cursive;color:var(--acc);text-decoration:none}
+.top nav{display:flex;gap:20px;font-size:14px;font-weight:500;flex:1}.top nav a{text-decoration:none}
+.top button{border:0;background:var(--acc);color:#fff;border-radius:999px;min-height:42px;padding:0 18px;font-weight:700;font-size:14px}
+.hero{position:relative;max-width:1400px;margin:16px auto 0;padding:0 20px}
+.hero .ph{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:10px;height:min(calc(100svh - 190px),720px);min-height:480px}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:20px}
+.hero .cap{background:var(--acc);color:#fff;border-radius:20px;padding:44px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero h1{font:800 clamp(40px,5vw,72px)/.95 var(--fd);letter-spacing:-.02em;margin:0 0 14px}
+.hero p{font-size:17px;margin:0 0 22px;max-width:40ch}
+.hero a{align-self:flex-start;display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:#fff;color:var(--ink);border-radius:999px;text-decoration:none;font-weight:700}
+.perks{max-width:1400px;margin:0 auto;padding:18px 20px;display:flex;flex-wrap:wrap;gap:10px}
+.perks span{background:var(--tile);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500}
+.shop{max-width:1400px;margin:0 auto;padding:36px 20px 72px}
+.shop header{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.shop h2{font:800 clamp(32px,4vw,48px)/1 var(--fd);letter-spacing:-.02em;margin:0}
+.chips{display:flex;gap:8px}.chip{border:1px solid var(--line);background:#fff;border-radius:999px;min-height:42px;padding:0 18px;font-weight:600;font-size:14px}.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}
+.pc-img{border-radius:16px}
+.pc-name{font-size:16px;font-weight:700;margin:12px 0 2px}.pc-meta{font-size:14px;color:var(--mute)}.pc-price{font-size:15px;font-weight:700;margin-top:4px}.pc-price.ask{color:var(--acc)}
+.pc-add{border-radius:999px;font-weight:700}.pc-sz{border-radius:999px}
+.card{max-width:1400px;margin:0 auto 72px;padding:0 20px}
+.card .in{background:#f8e7ef;border-radius:20px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);overflow:hidden}
+.card .t{padding:48px}.card h2{font:800 clamp(30px,3.6vw,44px)/1.05 var(--fd);margin:0 0 14px;letter-spacing:-.02em}.card p{margin:0 0 8px;font-size:16px}
+.card img{width:100%;height:100%;object-fit:cover;max-height:520px}
+@media(max-width:820px){.top nav{display:none}.top .in{justify-content:space-between}.hero{padding:0 12px}.hero .ph{grid-template-columns:1fr 1fr;height:auto}.hero .cap{grid-column:1/-1;padding:28px}.hero img{aspect-ratio:3/4;height:auto}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}.shop{padding:28px 12px 56px}.card .in{grid-template-columns:1fr}.card .t{padding:28px}}
+
+</style>
+</head>
+<body>
+<div class="pre">Prévia feita pela Livre Escala com fotos públicas da loja · preços e grades a confirmar com a loja</div>
+
+<header class="top"><div class="in"><a class="logo" href="#top">Daylin Modas</a><nav><a href="#loja">Blusas</a><a href="#loja">Regatas</a><a href="#sobre">Atacado e varejo</a></nav><button type="button" data-bag>Pedido (0)</button></div></header>
+<section class="hero" id="top"><div class="ph"><div class="cap"><h1>Blusas que vestem bem o GG</h1><p>Fabricação própria, atacado e varejo, com preço de fábrica.</p><a href="#loja">Ver as blusas</a></div><img src="img/h1.jpg" alt="Regata estampa geométrica rosa vestida em modelo plus size"><img src="img/p5-1.jpg" alt="Blusa estampa folhas coral"></div></section>
+<div class="perks"><span>Plus size · GG</span><span>Atacado e varejo</span><span>Fabricação própria</span><span>New Bancas · Brás</span></div>
+<section class="shop" id="loja"><header><h2>Chegaram na loja</h2><div class="chips" id="chips"></div></header><div id="grid"></div></section>
+<section class="card" id="sobre"><div class="in"><div class="t"><h2>Atacado e varejo, direto da fábrica</h2><p>A Daylin faz as próprias peças e vende para lojistas e para quem compra uma só.</p><p>New Bancas, Brás · WhatsApp (11) 94963-2678 e (11) 91684-9099</p></div><img src="img/h3.jpg" alt="Cartão da Daylin Modas" loading="lazy"></div></section>
+
+
+<section class="prop" id="proposta"><div class="in">
+ <h2>Esta prévia pode virar o site da sua loja</h2>
+ <p>Montamos esta página com fotos e vídeos públicos do Instagram da loja, para você ver como fica. Na versão final entram os seus preços, grades e fotos, o seu WhatsApp e um endereço que é seu.</p>
+ <div class="plans"><div class="plan"><small>Vitrine</small><b>R$ 297</b></div><div class="plan rec"><small>Catálogo · recomendado</small><b>R$ 597</b></div><div class="plan"><small>Completo</small><b>R$ 897</b></div></div>
+ <p>Manutenção opcional de R$ 97/mês para trocar peças e coleções. O que entra em cada plano, o Shelder explica em 10 minutos.</p>
+ <a class="btn" href="https://wa.me/5511954365533?text=Ol%C3%A1%2C%20Shelder!%20Vi%20a%20pr%C3%A9via%20do%20cat%C3%A1logo%20e%20quero%20saber%20mais.">Falar com a Livre Escala · (11) 95436-5533</a>
+</div></section>
+<footer class="foot"><div class="in"><span>Daylin Modas · atacado e varejo · fabricação própria · New Bancas, Brás · WhatsApp (11) 94963-2678 e (11) 91684-9099</span><span>Prévia feita pela Livre Escala · WhatsApp (11) 95436-5533</span></div></footer>
+<div class="drawer" id="drawer" hidden><div class="in"><b style="font-size:15px">Seu pedido</b><div id="lines"></div><div class="warn" id="warn"></div><div class="warn" id="copied"></div></div></div>
+<div class="cart"><div class="in"><div class="sum"><b id="cnt">Nenhuma peça</b><span id="tot">Escolha as peças</span></div><button type="button" class="go" id="bagToggle" style="background:transparent;color:inherit;border:1px solid currentColor">Ver pedido</button><a class="go" id="go" aria-disabled="true" href="#">Pedir</a></div></div>
+
+<script>
+{
+const D={"id": "daylin-modas", "name": "Daylin Modas", "ig": "daylin._modas", "tel": "5511949632678", "prods": [{"n": "Regata estampa geométrica", "cat": "Regatas", "imgs": ["p1-1", "p1-2", "p1-3"], "c": "Rosa"}, {"n": "Blusa Bonita estampa geométrica", "cat": "Blusas", "imgs": ["p2-1"], "c": "Verde", "sizes": ["Único"], "note": "Tecido leve"}, {"n": "Blusa listrada com corações", "cat": "Blusas", "imgs": ["p3-1", "p3-2"], "c": "Bege e marinho"}, {"n": "Blusa decote gota com corrente", "cat": "Blusas", "imgs": ["p4-1", "p4-2"], "c": "Vermelho"}, {"n": "Blusa estampa folhas", "cat": "Blusas", "imgs": ["p5-1", "p5-2"], "c": "Coral"}, {"n": "Regata estampa geométrica", "cat": "Regatas", "imgs": ["p6-1", "p6-2"], "c": "Cinza"}, {"n": "Blusa decote com botão", "cat": "Blusas", "imgs": ["p7-1", "p7-2"], "c": "Marinho"}, {"n": "Regata com tiras e botões", "cat": "Regatas", "imgs": ["p8-1", "p8-2"], "c": "Verde"}, {"n": "Regata com tiras e botões", "cat": "Regatas", "imgs": ["p9-1"], "c": "Cinza"}, {"n": "Blusa decote com botões", "cat": "Blusas", "imgs": ["p10-1"], "c": "Vinho"}, {"n": "Blusa estampa geométrica", "cat": "Blusas", "imgs": ["p11-1", "p11-2"], "c": "Pink"}], "cats": ["Blusas", "Regatas"], "min": 0};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>'R$ '+v.toFixed(2).replace('.',',');
+const P=D.prods.map((p,i)=>Object.assign({i},p));
+const K='cat2-'+D.id;let C=[];try{C=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(C))}catch(e){}};
+const sel={};
+const imgs=p=>p.imgs.slice(0,2).map((s,j)=>'<img '+(p.i>3||j?'loading="lazy" ':'')+'src="img/'+s+'.jpg" alt="'+esc(p.n+(p.c?', '+p.c:'')+(j?', outro ângulo':''))+'">').join('');
+const card=p=>'<article class="pc" data-cat="'+esc(p.cat)+'"><div class="pc-img">'+imgs(p)+(p.badge?'<span class="pc-badge">'+esc(p.badge)+'</span>':'')+'</div>'
+ +'<div class="pc-txt">'+(D.num?'<span class="pc-num">N°'+String(p.i+1).padStart(2,'0')+'</span>':'')+'<h3 class="pc-name">'+esc(p.n)+'</h3>'
+ +'<div class="pc-meta">'+esc([p.c,p.note].filter(Boolean).join(' · '))+'</div>'
+ +'<div class="pc-price'+(p.price?'':' ask')+'">'+(p.price?brl(p.price)+(p.pu?' <small>'+esc(p.pu)+'</small>':''):'Preço com a loja')+'</div></div>'
+ +(p.sizes?'<div class="pc-sizes">'+p.sizes.map(s=>'<button type="button" class="pc-sz" aria-pressed="false" data-p="'+p.i+'" data-s="'+esc(s)+'">'+esc(s)+'</button>').join('')+'</div>':'')
+ +'<button type="button" class="pc-add" data-p="'+p.i+'"'+(p.sizes&&p.sizes.length>1?' disabled':'')+'>'+(p.sizes&&p.sizes.length>1?'Escolha o tamanho':'Adicionar ao pedido')+'</button></article>';
+let cat='Tudo';
+const draw=()=>{$('grid').innerHTML=P.filter(p=>cat==='Tudo'||p.cat===cat).map(card).join('')};
+const chips=$('chips');if(chips){chips.innerHTML=['Tudo'].concat(D.cats).map(c=>'<button type="button" class="chip" aria-pressed="'+(c==='Tudo')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>').join('');
+ chips.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;for(const x of chips.children)x.setAttribute('aria-pressed',x===b);draw()})}
+const label=l=>{const p=P[l.p];return p.n+(p.c?' '+p.c:'')+(l.s?' (tam. '+l.s+')':'')};
+const msg=()=>{let t='Olá, '+D.name+'! Vim pelo catálogo e quero fazer um pedido:\n';let tot=0,all=true;
+ for(const l of C){const p=P[l.p];t+='- '+l.q+'x '+label(l)+(p.price?' ('+brl(p.price)+' cada)':'')+'\n';if(p.price)tot+=p.price*l.q;else all=false}
+ if(tot)t+=(all?'Total: ':'Total das peças com preço: ')+brl(tot)+'\n';return t+'Pode me confirmar preço, grade e envio?'};
+const render=()=>{const n=C.reduce((a,l)=>a+l.q,0);let tot=0;for(const l of C){const p=P[l.p];if(p.price)tot+=p.price*l.q}
+ $('cnt').textContent=n?n+(n>1?' peças no pedido':' peça no pedido'):'Nenhuma peça';
+ $('tot').textContent=n?(tot?brl(tot)+' nas peças com preço':'Preços confirmados pela loja'):(D.min?'Pedido mínimo: '+D.min+' peças':'Escolha as peças');
+ for(const b of document.querySelectorAll('[data-bag]'))b.textContent='Pedido ('+n+')';
+ $('lines').innerHTML=C.length?C.map((l,k)=>'<div class="line"><span>'+esc(label(l))+'</span><button class="q" type="button" data-k="'+k+'" data-d="-1" aria-label="Menos">−</button><b>'+l.q+'</b><button class="q" type="button" data-k="'+k+'" data-d="1" aria-label="Mais">+</button></div>').join(''):'<p style="font-size:14px">Seu pedido está vazio.</p>';
+ $('warn').textContent=D.min&&n<D.min?'Pedido mínimo da loja: '+D.min+' peças. Faltam '+(D.min-n)+'.':'';
+ const go=$('go');go.setAttribute('aria-disabled',n?'false':'true');
+ if(D.tel){go.href='https://wa.me/'+D.tel+'?text='+encodeURIComponent(msg());go.textContent='Pedir no WhatsApp'}else{go.href='https://ig.me/m/'+D.ig;go.textContent='Pedir no Instagram'}
+ save()};
+document.addEventListener('click',e=>{
+ const s=e.target.closest('.pc-sz');if(s){sel[s.dataset.p]=s.dataset.s;for(const x of s.parentNode.children)x.setAttribute('aria-pressed',x===s);const a=s.closest('.pc').querySelector('.pc-add');a.disabled=false;a.textContent='Adicionar ao pedido';return}
+ const a=e.target.closest('.pc-add');if(a){const p=+a.dataset.p,pr=P[p];const sz=sel[p]||(pr.sizes&&pr.sizes.length===1?pr.sizes[0]:'');const f=C.find(l=>l.p===p&&l.s===sz);
+  if(f)f.q+=1;else C.push({p,s:sz,q:1});a.textContent='Adicionado ✓';setTimeout(()=>{a.textContent='Adicionar ao pedido'},1300);render();return}
+ const q=e.target.closest('.q');if(q){const l=C[+q.dataset.k];l.q+=+q.dataset.d;if(l.q<1)C.splice(+q.dataset.k,1);render();return}
+ if(e.target.closest('[data-bag]')||e.target.closest('#bagToggle')){$('drawer').hidden=!$('drawer').hidden;return}
+ if(e.target.closest('#go')&&!D.tel){try{navigator.clipboard.writeText(msg()).then(()=>{$('copied').textContent='Pedido copiado. Cole na conversa do Instagram.';$('drawer').hidden=false},()=>{})}catch(err){}}
+});
+draw();render();
+}
+</script>
+</body>
+</html>
