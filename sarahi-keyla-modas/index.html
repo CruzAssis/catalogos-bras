@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sarahi Keyla · fábrica de corset no Brás</title>
+<meta name="claude:search" content="Prévia de catálogo online de uma loja de roupas do Brás, em São Paulo. A cliente escolhe as peças, monta o pedido e envia pelo WhatsApp da loja. Vitrine de moda com fotos da própria loja, feita como amostra pela Livre Escala.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f1f0ec;--ink:#0d0d0d;--mute:#6b6a66;--line:#cfcdc6;--tile:#e2e0da;--acc:#e6007e;--fd:"Anton",Impact,sans-serif;--fb:"Inter",system-ui,sans-serif;--pbg:#0d0d0d;--pink:#f1f0ec;--ph:400 56px/.95 "Anton",sans-serif;--pp:400 44px/1 "Anton",sans-serif}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--fb);overflow-x:clip;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.pre{font:12px/1.4 var(--fb);text-align:center;padding:6px 12px;background:var(--ink);color:var(--bg);letter-spacing:.02em}
+.pc{position:relative}
+.pc-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--tile)}
+.pc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.pc-img img+img{opacity:0}
+@media (hover:hover){.pc-img:hover img+img{opacity:1}}
+.pc-sizes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.pc-sz{min-width:44px;min-height:40px;padding:0 10px;border:1px solid var(--line);background:transparent;font-size:13px}
+.pc-sz[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pc-add{margin-top:10px;width:100%;min-height:44px;border:1px solid var(--ink);background:transparent;font-size:14px}
+.pc-add:hover{background:var(--ink);color:var(--bg)}
+.pc-add:disabled{opacity:.35;cursor:not-allowed;background:transparent;color:var(--ink)}
+.cart{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--ink);color:var(--bg)}
+.cart .in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;min-height:64px}
+.cart .sum{flex:1;font-size:13px;line-height:1.35}.cart .sum b{display:block;font-size:15px}
+.cart .go{min-height:46px;padding:0 22px;display:inline-flex;align-items:center;background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;border-radius:var(--r,0)}
+.cart .go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.drawer{position:fixed;left:0;right:0;bottom:64px;z-index:19;background:var(--bg);border-top:1px solid var(--line);max-height:60vh;overflow:auto;box-shadow:0 -12px 40px rgba(0,0,0,.12)}
+.drawer .in{max-width:760px;margin:0 auto;padding:18px 20px}
+.line{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.line span{flex:1}
+.q{width:40px;height:40px;border:1px solid var(--line);background:transparent}
+.warn{font-size:13px;margin-top:10px;font-weight:600}
+.prop{padding:72px 20px;background:var(--pbg,var(--ink));color:var(--pink,var(--bg))}
+.prop .in{max-width:1100px;margin:0 auto}
+.prop h2{font:var(--ph,500 32px/1.1 var(--fd));margin:0 0 14px;max-width:22ch}
+.prop p{max-width:58ch;opacity:.85;margin:0 0 10px;font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:currentColor;margin:26px 0;border:1px solid currentColor}
+.plan{background:var(--pbg,var(--ink));padding:20px}
+.plan small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.plan b{display:block;font:var(--pp,500 30px/1.1 var(--fd));margin-top:6px}
+.plan.rec{background:var(--pink,var(--bg));color:var(--pbg,var(--ink))}
+.prop a.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid currentColor;text-decoration:none;font-size:14px;margin-top:8px}
+@media(max-width:700px){.plans{grid-template-columns:1fr}}
+@media(max-width:520px){.cart .in{padding:8px 12px;gap:8px}.cart .sum{font-size:12px}.cart .sum span{display:none}.cart .sum b{font-size:14px}.cart .go{padding:0 14px;font-size:13px;min-height:44px}#bagToggle{display:none}}
+.foot{padding:28px 20px;font-size:13px;border-top:1px solid var(--line)}
+.foot .in{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:16px 22px;font:500 11px/1.5 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em}
+.top nav{display:grid}.top a{text-decoration:none}.top .logo{font:400 26px/1 var(--fd);letter-spacing:.01em}
+.top .r{justify-self:end;text-align:right}.top button{background:none;border:0;font:inherit;text-transform:uppercase;min-height:32px;padding:0}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);align-items:center;height:min(calc(100svh - 210px),860px);min-height:520px;padding:10px 22px 0;overflow:hidden}
+.hero h1{font:400 clamp(64px,9vw,150px)/.86 var(--fd);margin:0;text-transform:uppercase;align-self:start;padding-top:6vh}
+.hero .img{height:100%;max-height:860px;align-self:end;position:relative}
+.hero .img img{height:100%;width:100%;object-fit:cover;object-position:50% 40%}
+.hero .side{align-self:center;text-align:right}
+.hero .side b{display:block;font:400 clamp(36px,4.4vw,68px)/.92 var(--fd);text-transform:uppercase}
+.hero .side p{font:400 12px/1.6 "IBM Plex Mono",monospace;text-transform:uppercase;margin:16px 0 0 auto;max-width:28ch}
+.hero .big{position:absolute;left:0;right:0;bottom:-.08em;text-align:center;font:400 clamp(70px,13vw,230px)/.8 var(--fd);color:var(--acc);text-transform:uppercase;white-space:nowrap;pointer-events:none;mix-blend-mode:multiply}
+.tick{background:var(--ink);color:var(--bg);font:500 12px/1 "IBM Plex Mono",monospace;text-transform:uppercase;display:flex;gap:40px;padding:14px 22px;overflow:hidden;white-space:nowrap}
+.tick span::before{content:"✦ ";color:var(--acc)}
+.shop{padding:56px 22px 80px}
+.shop header{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.shop h2{font:400 clamp(48px,7vw,104px)/.88 var(--fd);text-transform:uppercase;margin:0}
+.chips{display:flex;gap:6px}.chip{font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;border:1px solid var(--ink);background:none;min-height:40px;padding:0 14px}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 14px}
+.pc-badge{position:absolute;top:10px;left:10px;background:var(--acc);color:#fff;font:500 11px/1 "IBM Plex Mono",monospace;text-transform:uppercase;padding:6px 8px}
+.pc-txt{padding-top:10px}.pc-num{font:500 11px "IBM Plex Mono",monospace;color:var(--mute)}
+.pc-name{font:400 30px/1 var(--fd);text-transform:uppercase;margin:4px 0}
+.pc-meta{font:400 11px/1.5 "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mute)}
+.pc-price{font:400 26px/1.1 var(--fd);margin-top:6px}.pc-price small{font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mute)}
+.pc-price.ask{font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--acc)}
+.pc-add{font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase}
+.fab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 22px 80px}
+.fab figure{margin:0}.fab img{aspect-ratio:9/16;width:100%;object-fit:cover}
+.fab figcaption{font:500 11px/1.5 "IBM Plex Mono",monospace;text-transform:uppercase;margin-top:8px}
+.fabt{padding:0 22px 22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+.fabt h2{font:400 clamp(44px,6vw,90px)/.88 var(--fd);text-transform:uppercase;margin:0}
+.fabt p{font:400 12px/1.6 "IBM Plex Mono",monospace;text-transform:uppercase;max-width:40ch;margin:0}
+@media(max-width:860px){.hero{grid-template-columns:1fr;height:auto;min-height:0;padding-bottom:90px}.hero h1{padding-top:0;font-size:72px}.hero .img{height:62svh}.hero .side{text-align:left;padding-top:18px}.hero .side p{margin-left:0}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 10px}.pc-name{font-size:24px}.fab{grid-template-columns:1fr 1fr}.fab figure:last-child{display:none}.top nav{display:none}.top{grid-template-columns:auto 1fr}.top .r{grid-column:2}}
+
+</style>
+</head>
+<body>
+<div class="pre">Prévia feita pela Livre Escala com fotos públicas da loja · preços e grades a confirmar com a loja</div>
+
+<header class="top"><nav><a href="#loja">Corsets</a><a href="#loja">Cartela de cores</a><a href="#fabrica">A fábrica</a></nav><span class="logo">SARAHI KEYLA</span><span class="r"><button type="button" data-bag>Pedido (0)</button><br>Atacado · Brás SP</span></header>
+<section class="hero"><h1>Fonte do corset no Brás</h1><div class="img"><img src="img/h1.jpg" alt="Corsets nos manequins da loja Sarahi Keyla"></div><div class="side"><b>Fabricação própria</b><p>Modelos novos toda semana e preço de fábrica para quem revende. Dois boxes no Brás, das 4h às 14h.</p></div><div class="big">Direto da fábrica</div></section>
+<div class="tick"><span>Corset Samira de volta</span><span>Jazmin em 14 cores</span><span>Envio para todo o Brasil</span><span>Shopping da Juta D13/D14</span><span>Shopping Allbras 263</span></div>
+<section class="shop" id="loja"><header><h2>Corsets</h2><div class="chips" id="chips"></div></header><div id="grid"></div></section>
+<div class="fabt" id="fabrica"><h2>A fábrica</h2><p>Rua Rodrigues dos Santos, 91 e 100 · Shopping Allbras box 263 e Shopping da Juta box D13/D14 · atendimento das 4h às 14h</p></div>
+<section class="fab"><figure><img src="img/x1.jpg" alt="Fachada do box Sarahi Keyla" loading="lazy"><figcaption>Box Sarahi Keyla · fabricação própria</figcaption></figure><figure><img src="img/x2.jpg" alt="Fonte do corset no Brás" loading="lazy"><figcaption>Fonte do corset no Brás</figcaption></figure><figure><img src="img/x3.jpg" alt="Atendimento na loja" loading="lazy"><figcaption>Atendimento para revendedoras</figcaption></figure></section>
+
+
+<section class="prop" id="proposta"><div class="in">
+ <h2>Esta prévia pode virar o site da sua loja</h2>
+ <p>Montamos esta página com fotos e vídeos públicos do Instagram da loja, para você ver como fica. Na versão final entram os seus preços, grades e fotos, o seu WhatsApp e um endereço que é seu.</p>
+ <div class="plans"><div class="plan"><small>Vitrine</small><b>R$ 297</b></div><div class="plan rec"><small>Catálogo · recomendado</small><b>R$ 597</b></div><div class="plan"><small>Completo</small><b>R$ 897</b></div></div>
+ <p>Manutenção opcional de R$ 97/mês para trocar peças e coleções. O que entra em cada plano, o Shelder explica em 10 minutos.</p>
+ <a class="btn" href="https://wa.me/5511954365533?text=Ol%C3%A1%2C%20Shelder!%20Vi%20a%20pr%C3%A9via%20do%20cat%C3%A1logo%20e%20quero%20saber%20mais.">Falar com a Livre Escala · (11) 95436-5533</a>
+</div></section>
+<footer class="foot"><div class="in"><span>Sarahi Keyla Modas · fabricação própria · Shopping da Juta D13/D14 e Shopping Allbras 263 · 4h às 14h</span><span>Prévia feita pela Livre Escala · WhatsApp (11) 95436-5533</span></div></footer>
+<div class="drawer" id="drawer" hidden><div class="in"><b style="font-size:15px">Seu pedido</b><div id="lines"></div><div class="warn" id="warn"></div><div class="warn" id="copied"></div></div></div>
+<div class="cart"><div class="in"><div class="sum"><b id="cnt">Nenhuma peça</b><span id="tot">Escolha as peças</span></div><button type="button" class="go" id="bagToggle" style="background:transparent;color:inherit;border:1px solid currentColor">Ver pedido</button><a class="go" id="go" aria-disabled="true" href="#">Pedir</a></div></div>
+
+<script>
+{
+const D={"id": "sarahi-keyla-modas", "name": "Sarahi Keyla", "ig": "sarahi_keyla.modas", "tel": "5511963399675", "prods": [{"n": "Corset Samira", "cat": "Corsets", "imgs": ["p1-1", "p1-2", "p1-3"], "c": "Nude rendado", "badge": "Reposição", "note": "Alças reguláveis, sete barbatanas"}, {"n": "Corset Rebeca", "cat": "Corsets", "imgs": ["p2-1", "p2-2", "p2-3", "p2-4"], "c": "Vermelho", "note": "Chantilly, barbatanas, alça com laço"}, {"n": "Corset Cloe", "cat": "Corsets", "imgs": ["p3-1", "p3-2", "p3-3"], "c": "Rosa", "note": "Rendado com bojo"}, {"n": "Corset Íris", "cat": "Corsets", "imgs": ["p4-1", "p4-2"], "c": "Preto", "note": "Cetim com renda e barra"}, {"n": "Corset Sara", "cat": "Corsets", "imgs": ["p5-1", "p5-2"], "c": "Marrom", "note": "Renda"}, {"n": "Corset Carol", "cat": "Corsets", "imgs": ["p6-1"], "c": "Branco", "note": "Renda"}, {"n": "Corset Maria", "cat": "Corsets", "imgs": ["p7-1"], "c": "Off-white"}, {"n": "Corset Alice", "cat": "Corsets", "imgs": ["p8-1"], "c": "Rosa", "note": "Com bojo"}, {"n": "Corset Chloe", "cat": "Corsets", "imgs": ["p9-1"], "c": "Estampado", "price": 30, "pu": "no atacado"}, {"n": "Corset Ely", "cat": "Corsets", "imgs": ["p10-1"], "c": "Vermelho", "note": "Cetim decote V"}, {"n": "Corset Jazmin", "cat": "Corsets", "imgs": ["p11-1"], "c": "14 cores", "price": 30, "pu": "no atacado"}, {"n": "Corset rendado", "cat": "Cores", "imgs": ["p12-1"], "c": "Azul royal"}, {"n": "Corset rendado", "cat": "Cores", "imgs": ["p13-1"], "c": "Branco"}, {"n": "Corset rendado", "cat": "Cores", "imgs": ["p14-1"], "c": "Marrom"}, {"n": "Corset com bojo", "cat": "Cores", "imgs": ["p15-1"], "c": "Branco"}], "cats": ["Corsets", "Cores"], "min": 0, "num": true};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>'R$ '+v.toFixed(2).replace('.',',');
+const P=D.prods.map((p,i)=>Object.assign({i},p));
+const K='cat2-'+D.id;let C=[];try{C=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(C))}catch(e){}};
+const sel={};
+const imgs=p=>p.imgs.slice(0,2).map((s,j)=>'<img '+(p.i>3||j?'loading="lazy" ':'')+'src="img/'+s+'.jpg" alt="'+esc(p.n+(p.c?', '+p.c:'')+(j?', outro ângulo':''))+'">').join('');
+const card=p=>'<article class="pc" data-cat="'+esc(p.cat)+'"><div class="pc-img">'+imgs(p)+(p.badge?'<span class="pc-badge">'+esc(p.badge)+'</span>':'')+'</div>'
+ +'<div class="pc-txt">'+(D.num?'<span class="pc-num">N°'+String(p.i+1).padStart(2,'0')+'</span>':'')+'<h3 class="pc-name">'+esc(p.n)+'</h3>'
+ +'<div class="pc-meta">'+esc([p.c,p.note].filter(Boolean).join(' · '))+'</div>'
+ +'<div class="pc-price'+(p.price?'':' ask')+'">'+(p.price?brl(p.price)+(p.pu?' <small>'+esc(p.pu)+'</small>':''):'Preço com a loja')+'</div></div>'
+ +(p.sizes?'<div class="pc-sizes">'+p.sizes.map(s=>'<button type="button" class="pc-sz" aria-pressed="false" data-p="'+p.i+'" data-s="'+esc(s)+'">'+esc(s)+'</button>').join('')+'</div>':'')
+ +'<button type="button" class="pc-add" data-p="'+p.i+'"'+(p.sizes&&p.sizes.length>1?' disabled':'')+'>'+(p.sizes&&p.sizes.length>1?'Escolha o tamanho':'Adicionar ao pedido')+'</button></article>';
+let cat='Tudo';
+const draw=()=>{$('grid').innerHTML=P.filter(p=>cat==='Tudo'||p.cat===cat).map(card).join('')};
+const chips=$('chips');if(chips){chips.innerHTML=['Tudo'].concat(D.cats).map(c=>'<button type="button" class="chip" aria-pressed="'+(c==='Tudo')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>').join('');
+ chips.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;for(const x of chips.children)x.setAttribute('aria-pressed',x===b);draw()})}
+const label=l=>{const p=P[l.p];return p.n+(p.c?' '+p.c:'')+(l.s?' (tam. '+l.s+')':'')};
+const msg=()=>{let t='Olá, '+D.name+'! Vim pelo catálogo e quero fazer um pedido:\n';let tot=0,all=true;
+ for(const l of C){const p=P[l.p];t+='- '+l.q+'x '+label(l)+(p.price?' ('+brl(p.price)+' cada)':'')+'\n';if(p.price)tot+=p.price*l.q;else all=false}
+ if(tot)t+=(all?'Total: ':'Total das peças com preço: ')+brl(tot)+'\n';return t+'Pode me confirmar preço, grade e envio?'};
+const render=()=>{const n=C.reduce((a,l)=>a+l.q,0);let tot=0;for(const l of C){const p=P[l.p];if(p.price)tot+=p.price*l.q}
+ $('cnt').textContent=n?n+(n>1?' peças no pedido':' peça no pedido'):'Nenhuma peça';
+ $('tot').textContent=n?(tot?brl(tot)+' nas peças com preço':'Preços confirmados pela loja'):(D.min?'Pedido mínimo: '+D.min+' peças':'Escolha as peças');
+ for(const b of document.querySelectorAll('[data-bag]'))b.textContent='Pedido ('+n+')';
+ $('lines').innerHTML=C.length?C.map((l,k)=>'<div class="line"><span>'+esc(label(l))+'</span><button class="q" type="button" data-k="'+k+'" data-d="-1" aria-label="Menos">−</button><b>'+l.q+'</b><button class="q" type="button" data-k="'+k+'" data-d="1" aria-label="Mais">+</button></div>').join(''):'<p style="font-size:14px">Seu pedido está vazio.</p>';
+ $('warn').textContent=D.min&&n<D.min?'Pedido mínimo da loja: '+D.min+' peças. Faltam '+(D.min-n)+'.':'';
+ const go=$('go');go.setAttribute('aria-disabled',n?'false':'true');
+ if(D.tel){go.href='https://wa.me/'+D.tel+'?text='+encodeURIComponent(msg());go.textContent='Pedir no WhatsApp'}else{go.href='https://ig.me/m/'+D.ig;go.textContent='Pedir no Instagram'}
+ save()};
+document.addEventListener('click',e=>{
+ const s=e.target.closest('.pc-sz');if(s){sel[s.dataset.p]=s.dataset.s;for(const x of s.parentNode.children)x.setAttribute('aria-pressed',x===s);const a=s.closest('.pc').querySelector('.pc-add');a.disabled=false;a.textContent='Adicionar ao pedido';return}
+ const a=e.target.closest('.pc-add');if(a){const p=+a.dataset.p,pr=P[p];const sz=sel[p]||(pr.sizes&&pr.sizes.length===1?pr.sizes[0]:'');const f=C.find(l=>l.p===p&&l.s===sz);
+  if(f)f.q+=1;else C.push({p,s:sz,q:1});a.textContent='Adicionado ✓';setTimeout(()=>{a.textContent='Adicionar ao pedido'},1300);render();return}
+ const q=e.target.closest('.q');if(q){const l=C[+q.dataset.k];l.q+=+q.dataset.d;if(l.q<1)C.splice(+q.dataset.k,1);render();return}
+ if(e.target.closest('[data-bag]')||e.target.closest('#bagToggle')){$('drawer').hidden=!$('drawer').hidden;return}
+ if(e.target.closest('#go')&&!D.tel){try{navigator.clipboard.writeText(msg()).then(()=>{$('copied').textContent='Pedido copiado. Cole na conversa do Instagram.';$('drawer').hidden=false},()=>{})}catch(err){}}
+});
+draw();render();
+}
+</script>
+</body>
+</html>
