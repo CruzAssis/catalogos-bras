@@ -86,6 +86,64 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 .feira .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.feira img{aspect-ratio:9/16;width:100%;object-fit:cover}
 @media(max-width:820px){.hero{grid-template-columns:1fr 1fr;height:72svh;min-height:440px}.hero img:nth-child(3){display:none}.hero .cap{bottom:20px;left:16px;right:16px}.top nav{display:none}.top .in{grid-template-columns:1fr auto;padding:10px 16px}.logo{text-align:left}.trio{grid-template-columns:1fr 1fr}.trio a:last-child{display:none}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 10px}.shop{padding:0 14px 60px}.feira .in{grid-template-columns:1fr}}
 
+
+.pl{padding:72px 20px;background:var(--bg);color:var(--ink);border-top:1px solid var(--line)}
+.pl .in{max-width:1100px;margin:0 auto}
+.pl .kick{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.65;margin:0 0 10px}
+.pl h2{font-family:var(--fd);font-weight:500;font-size:clamp(28px,4.2vw,44px);line-height:1.05;margin:0 0 14px;max-width:20ch;letter-spacing:-.01em}
+.pl h3{font-family:var(--fd);font-weight:500;font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:56px 0 14px}
+.pl p.lead{font-size:17px;max-width:60ch;margin:0 0 8px}
+.pl .muted{opacity:.7;font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0 0}
+.facts div{background:var(--bg);padding:16px}
+.facts b{display:block;font-family:var(--fd);font-size:26px;line-height:1.1}
+.facts span{font-size:13px;opacity:.75}
+.seen{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 32px}
+.seen li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.seen li b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;font-weight:600;margin-bottom:2px}
+.read{margin:24px 0 0;padding:18px 20px;border-left:3px solid var(--ink);font-size:16px;max-width:70ch}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps3 div{border-top:2px solid var(--ink);padding-top:12px}
+.steps3 b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.steps3 ul{margin:0;padding-left:18px;font-size:15px}
+.steps3 li{margin:4px 0}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.mock{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--tile);border-radius:6px}
+.mock img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mock .ov{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.mock .ov strong{display:block;font-family:var(--fd);font-size:22px;line-height:1.08;font-weight:600}
+.mock .ov small{display:block;font-size:12px;margin-top:6px;opacity:.9}
+.mock .tag{position:absolute;top:10px;left:10px;background:#fff;color:#111;font-size:11px;font-weight:600;padding:4px 8px;border-radius:99px}
+.mock .cnt{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:4px 8px;border-radius:99px}
+.mock.split img{width:50%}.mock.split img+img{left:50%}
+.post h4{font-size:16px;margin:14px 0 6px;font-weight:600}
+.post dl{margin:0;font-size:14px}
+.post dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:10px;font-weight:600}
+.post dd{margin:2px 0 0}
+.ad{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:40px;align-items:start}
+.igad{background:#fff;color:#111;border:1px solid #dbdbdb;border-radius:10px;overflow:hidden;font:14px/1.4 -apple-system,system-ui,sans-serif}
+.igad .hd{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.igad .av{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:13px}
+.igad .hd b{font-size:13px;display:block}.igad .hd span{font-size:12px;color:#737373}
+.igad .ph{position:relative;aspect-ratio:4/5;background:#eee}
+.igad .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.igad .cta{display:flex;justify-content:space-between;align-items:center;padding:12px;border-bottom:1px solid #efefef;font-weight:600;font-size:14px;color:#0a7c3e}
+.igad .cap{padding:10px 12px 14px;font-size:13.5px}
+.ad dl{margin:0;font-size:15px}
+.ad dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:14px;font-weight:600}
+.ad dd{margin:3px 0 0}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.tier{background:var(--bg);padding:22px}
+.tier.rec{background:var(--ink);color:var(--bg)}
+.tier small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.tier .pr{font-family:var(--fd);font-size:34px;line-height:1.05;margin:8px 0 2px}
+.tier .im{font-size:13px;opacity:.8}
+.tier ul{margin:14px 0 0;padding-left:18px;font-size:14px}
+.tier li{margin:5px 0}
+.terms{font-size:13.5px;opacity:.8;margin-top:18px;max-width:80ch}
+.pl a.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;margin-top:26px;border-radius:var(--r,0)}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}.seen{grid-template-columns:1fr}.steps3,.posts,.tiers{grid-template-columns:1fr}.ad{grid-template-columns:1fr}.pl{padding:56px 16px}}
+
 </style>
 </head>
 <body>
@@ -99,12 +157,27 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 <section class="feira" id="feira"><div class="in"><div><h2>Na banca da Feira da Madrugada</h2><p>Rua Tiers, esquina com a Alexandrino, 248 · Brás, São Paulo. Atacado e varejo, e fazemos entrega.</p></div><div class="pics"><img src="img/x1.jpg" alt="Caminho até a banca na Feira da Madrugada" loading="lazy"><img src="img/x2.jpg" alt="Vestidos na banca" loading="lazy"><img src="img/x3.jpg" alt="Cartão da Modas Jaciely" loading="lazy"></div></div></section>
 
 
-<section class="prop" id="proposta"><div class="in">
- <h2>Esta prévia pode virar o site da sua loja</h2>
- <p>Montamos esta página com fotos e vídeos públicos do Instagram da loja, para você ver como fica. Na versão final entram os seus preços, grades e fotos, o seu WhatsApp e um endereço que é seu.</p>
- <div class="plans"><div class="plan"><small>Vitrine</small><b>R$ 297</b></div><div class="plan rec"><small>Catálogo · recomendado</small><b>R$ 597</b></div><div class="plan"><small>Completo</small><b>R$ 897</b></div></div>
- <p>Manutenção opcional de R$ 97/mês para trocar peças e coleções. O que entra em cada plano, o Shelder explica em 10 minutos.</p>
- <a class="btn" href="https://wa.me/5511954365533?text=Ol%C3%A1%2C%20Shelder!%20Vi%20a%20pr%C3%A9via%20do%20cat%C3%A1logo%20e%20quero%20saber%20mais.">Falar com a Livre Escala · (11) 95436-5533</a>
+
+<section class="pl" id="proposta"><div class="in">
+ <p class="kick">Plano de 90 dias · feito para Modas Jaciely</p>
+ <h2>Atenção vocês já têm. O que falta é transformar quem viu em quem pede.</h2>
+ <p class="lead">Analisei o Instagram, os collabs e os anúncios da Modas Jaciely em 15/12/2026. O que segue é o que eu faria nos próximos 90 dias.</p>
+ <div class="facts"><div><b>105 mil</b><span>seguidores no Instagram</span></div><div><b>R$ 65</b><span>qualquer vestido longo</span></div><div><b>2</b><span>números de WhatsApp no perfil</span></div><div><b>0</b><span>anúncios ativos na Meta</span></div></div>
+ <h3>O que eu vi no digital de vocês</h3>
+ <ul class="seen"><li><b>Funciona</b>Audiência grande e collabs com as páginas de dicas do Brás, cheios de comentários.</li><li><b>Funciona</b>Preço claro e fácil de lembrar: qualquer vestido longo por R$ 65.</li><li><b>Vazamento</b>A bio fala de um &quot;número novo&quot; (97745-8185), mas o link da bio e o cartão da banca levam para outro (96607-0078).</li><li><b>Vazamento</b>Comentários &quot;contato&quot; e &quot;valor&quot; nos collabs sem resposta com link. Cada um é uma cliente esperando.</li><li><b>Vazamento</b>Sem catálogo: quem é de fora depende de vídeo e direct para escolher estampa e tamanho.</li><li><b>Vazamento</b>Nenhum anúncio ativo. As 105 mil pessoas que já engajaram nunca são lembradas depois.</li></ul>
+ <p class="read">Leitura: a Jaciely não precisa ser descoberta, precisa ser lembrada e facilitar o pedido. O mais barato aqui é anunciar para quem já interagiu com o perfil e mandar essa pessoa para um catálogo com um número só.</p>
+ <h3>Como seriam os 90 dias</h3>
+ <div class="steps3"><div><b>Mês 1 · base</b><ul><li>Um número só em todos os lugares (bio, link, cartão e catálogo)</li><li>Catálogo no ar com estampas e &quot;como chegar na banca&quot;</li><li>Resposta pronta com o link para os comentários dos collabs</li><li>Anúncio para quem já interagiu com o perfil</li></ul></div><div><b>Mês 2 · ajuste</b><ul><li>2 conceitos novos por semana</li><li>Segunda campanha para lojistas de fora (atacado e envio por ônibus)</li><li>8 posts com chamada para o catálogo</li></ul></div><div><b>Mês 3 · coleção</b><ul><li>Coleção de Carnaval com aviso para a lista de clientes do WhatsApp</li><li>Relatório com conversas, pedidos de fora e pedido médio contra o mês 1</li></ul></div></div>
+ <h3>3 posts que faríamos</h3>
+ <p class="muted">Exemplos com as fotos que vocês já publicaram. A arte final é aprovada por vocês antes de ir ao ar.</p>
+ <div class="posts"><article class="post"><div class="mock"><img src="img/x2.jpg" alt="" loading="lazy"><span class="tag">Reels</span><div class="ov"><strong>Qualquer vestido longo por R$ 65. Agora dá para pedir de casa.</strong><small>Catálogo no link da bio</small></div></div><h4>&quot;Viu no vídeo? Pede de casa&quot;</h4><dl><dt>Por quê</dt><dd>Os collabs trazem gente de todo o Brasil que não consegue ir à banca de madrugada. Esse Reels fala com essa cliente e mostra o caminho.</dd><dt>Como funciona</dt><dd>Vídeo curto da banca com texto na tela: &quot;qualquer vestido longo R$ 65 · escolhe no catálogo · pede no WhatsApp&quot;. O link do catálogo vai fixado no primeiro comentário.</dd></dl></article><article class="post"><div class="mock split"><img src="img/p1-1.jpg" alt="" loading="lazy"><img src="img/p3-1.jpg" alt="" loading="lazy"><span class="tag">Carrossel</span><span class="cnt">1/6</span><div class="ov"><strong>5 estampas para virar o ano</strong><small>Vestidos longos · R$ 65</small></div></div><h4>Estampas para o réveillon</h4><dl><dt>Por quê</dt><dd>Dezembro é quando a cliente compra o vestido da virada. Carrossel com as estampas ajuda a escolher sem precisar perguntar no direct.</dd><dt>Como funciona</dt><dd>6 slides: capa, 1 estampa por slide com os tamanhos e o último com &quot;pede pelo catálogo&quot; e o número único da loja.</dd></dl></article><article class="post"><div class="mock"><img src="img/x1.jpg" alt="" loading="lazy"><span class="tag">Fixado</span><span class="cnt">1/4</span><div class="ov"><strong>Como chegar na banca da madrugada</strong><small>Rua Tiers × Alexandrino, 248</small></div></div><h4>Como chegar na banca</h4><dl><dt>Por quê</dt><dd>A cliente presencial chega de madrugada, às vezes de excursão. Um post fixado com o caminho e o número certo evita que ela se perca ou chame o número antigo.</dd><dt>Como funciona</dt><dd>4 slides com fotos do caminho, horário da feira, o cartão da banca e o número único. Fica fixado no topo do perfil.</dd></dl></article></div>
+ <h3>1 anúncio que subiríamos</h3>
+ <div class="ad"><div class="igad"><div class="hd"><div class="av">MJ</div><div><b>modas_jaciely2019</b><span>Patrocinado</span></div></div><div class="ph"><img src="img/p2-1.jpg" alt="" loading="lazy"></div><div class="cta"><span>Enviar mensagem pelo WhatsApp</span><span>›</span></div><div class="cap"><b>modas_jaciely2019</b> Viu nossos vestidos nos vídeos do Brás? Qualquer vestido longo por R$ 65. Escolhe a estampa no catálogo e pede pelo WhatsApp. Enviamos por ônibus.</div></div><dl><dt>Objetivo</dt><dd>Conversas no WhatsApp (clique para o WhatsApp).</dd><dt>Público</dt><dd>Quem interagiu com o Instagram da loja nos últimos 90 dias e quem visitou o catálogo. É o público mais barato: já conhece a Jaciely.</dd><dt>Mensagem pronta</dt><dd>&quot;Oi! Vi o anúncio e quero ver as estampas do catálogo.&quot;</dd><dt>Verba</dt><dd>R$ 20 a R$ 30 por dia, no cartão da loja. Nos primeiros 7 dias não mexemos.</dd><dt>Por que este</dt><dd>A Jaciely já pagou a parte cara, que é ser vista. O anúncio só lembra quem já viu e entrega o caminho do pedido.</dd><dt>Como medimos</dt><dd>Conversas por dia, pedidos de fora de SP e quantas clientes voltam a comprar.</dd></dl></div>
+ <h3>Investimento</h3>
+ <p class="muted">O trabalho com a Jaciely é mais de organizar e converter do que de produzir: o público e os vídeos já existem. O Coleção cobre o anúncio, o catálogo e o atendimento dos comentários.</p>
+ <div class="tiers"><div class="tier"><small>Vitrine</small><div class="pr">R$ 597</div><div class="im">implantação · + R$ 97/mês</div><ul><li>Este catálogo no ar com as suas peças, preços e grades</li><li>Pedido montado direto no seu WhatsApp</li><li>Troca de peças e coleções todo mês</li></ul></div><div class="tier rec"><small>Coleção · recomendado</small><div class="pr">R$ 1.500/mês</div><div class="im">implantação R$ 997 · verba de anúncio à parte</div><ul><li>Tudo da Vitrine</li><li>Anúncio de clique para o WhatsApp, com 6 conceitos de criativo no 1º mês e 2 novos por semana</li><li>8 posts por mês (arte + legenda, você aprova antes)</li><li>WhatsApp Business organizado: etiquetas, saudação e respostas rápidas</li><li>Relatório de 1 página todo mês, com os números e o que muda</li></ul></div><div class="tier"><small>Marca</small><div class="pr">R$ 2.800/mês</div><div class="im">implantação R$ 1.997 · verba à parte</div><ul><li>Tudo da Coleção</li><li>Google: anúncio para quem procura atacado no Brás + perfil no Google Maps</li><li>Fotos de coleção com modelo por IA, peça fiel à real</li><li>12 posts por mês e campanha de lançamento a cada coleção</li></ul></div></div>
+ <p class="terms">Coleção e Marca com contrato de 6 meses; implantação e 1º mês na assinatura. A verba de anúncio é paga direto à Meta, no cartão da loja (sugestão inicial: R$ 20 a R$ 30 por dia, cerca de R$ 600 a R$ 900 por mês). A Livre Escala cuida só do digital. Não prometemos resultado: todo mês você recebe os números e vê o que foi feito.</p>
+ <a class="btn" href="https://wa.me/5511954365533?text=Ol%C3%A1%2C%20Shelder%21%20Vi%20o%20plano%20de%2090%20dias%20da%20Modas%20Jaciely%20e%20quero%20conversar.">Conversar sobre o plano · (11) 95436-5533</a>
 </div></section>
 <footer class="foot"><div class="in"><span>Modas Jaciely · atacado e varejo · Rua Tiers esquina com a Alexandrino, 248 · Feira da Madrugada, Brás</span><span>Prévia feita pela Livre Escala · WhatsApp (11) 95436-5533</span></div></footer>
 <div class="drawer" id="drawer" hidden><div class="in"><b style="font-size:15px">Seu pedido</b><div id="lines"></div><div class="warn" id="warn"></div><div class="warn" id="copied"></div></div></div>
